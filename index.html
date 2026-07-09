@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    
+</head>
+<body>
+    <div class="contanier bg-black">
+<div class="left bg-black">
+       <div class="close">
+                <img width="30" class="invert" src="img/close.svg" alt="">
+            </div>
+    <div class="home  p-1 rounded bg-grey m-1 ">
+        <div class="logo"><img src="img/logo.svg"  width="150"  class="invert"></div>
+        <ul>
+            <li><img src="img/home.svg" class="invert" alt="home">Home</li>
+            <li><img src="img/search.svg" class="invert" alt="search">Search</li>
+        </ul>
+    </div>
+    <div class="library bg-grey p-1  m-1 rounded">
+        <div class="heading flex "><img src="img/playlist.svg"class="invert"  alt="">
+        <h5> Your Library</h5>
+       </div>
+       <div class="songlist  m-1 p-1">
+        <ul>
+           
+           
+          
+        </ul>
+       
+       </div>
+        <div class="footer">
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                </div>    
+           </div>
+</div>
+<div class="right ">
+    <div class="header rounded flex">
+        <div class="nav  bg-grey">
+            
+                <img src="img/hamburger.svg" class="invert hamburger" alt="">
+         
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-chevron-left" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
+</svg>
+        </div>
+        <div class="button">
+            <button class="signupbtn">Sign Up</button>
+            <button class="loginbtn">Login</button>
+        </div>
+        </div>
+
+        <div class="spotifyplaylist ">
+            <h2>Spotify Playlist</h2>
+            <div class="cardcontainer m-1">
+                <div class="card rounded ">
+                    <div class="play">
+                        <img src="img/play.svg" alt="">
+                    </div>
+                    <img src="songs/cs/cover (1).jpg " class="rounded " alt="">
+                    <h3>Happy Hits!</h3>
+                    <p>Hits to boost your mood and fill your with happyniess</p>
+                </div>
+                <div class="card rounded ">
+                    <div class="play">
+                        <img src="img/play.svg" alt="">
+                    </div>
+                    <img src="songs/cs/cover (1).jpg " class="rounded " alt="">
+                    <h3>Happy Hits!</h3>
+                    <p>Hits to boost your mood and fill your with happyniess</p>
+                </div>
+            </div>
+            <div class="playbar">
+                <div class="seekbar">
+                    <div class="circle">
+
+                    </div>
+                </div>
+                <div class="above flex ">
+                <div class="songinfo"></div>
+                <div class="songbutton flex item-center " style="margin-bottom: 10px; ">
+                    <img src="img/prevsong.svg "class="invert" id="previous" alt="">
+                <img src="img/play.svg" id="play" class="invert" alt="">
+            <img src="img/nextsong.svg" id="next" class="invert" alt="">
+            </div>
+            <div class="songtime"></div>
+            </div>
+            </div>
+    </div>
+
+</div>  
+</div>  
+<script src="script.js"></script>
+</body>
+</html>
