@@ -1,5 +1,6 @@
 console.log('i am here  ');
   let curentSong=new Audio();
+  let songs;
 function secondsToMinutesSeconds(seconds) {
     if (isNaN(seconds) || seconds < 0) {
         return "00:00";
@@ -41,7 +42,7 @@ const playmusic= (track,pause=false)=>{
 }
 
  async function main(){
- let songs= await getsongs()
+  songs= await getsongs()
  playmusic(songs[0],true)
  let songul=document.querySelector(".songlist").getElementsByTagName("ul")[0]
  for (const song of songs) {
@@ -75,7 +76,6 @@ Array.from(document.querySelector(".songlist").getElementsByTagName("li")).forEa
    }
  })
  curentSong.addEventListener("timeupdate",()=>{
- console.log(curentSong.currentTime,curentSong.duration);
    document.querySelector(".songtime").innerHTML=secondsToMinutesSeconds(curentSong.currentTime)+"/"+secondsToMinutesSeconds(curentSong.duration)
  document.querySelector(".circle").style.left = (curentSong.currentTime / curentSong.duration) * 100 + "%";
 })
@@ -90,6 +90,14 @@ document.querySelector(".hamburger").addEventListener("click",()=>{
 document.querySelector(".close").addEventListener("click",()=>{
    document.querySelector(".left").style.left="-120%"
 })
-
+previous.addEventListener("click",()=>{
+   console.log("previous");
+})
+next.addEventListener("click",()=>{
+    let index = songs.indexOf(curentSong.src.split("/").slice(-1)[0]);
+ if((index+1) > songs.length ){
+   playmusic(songs[index+1])}
+   
+})
 }
 main()
